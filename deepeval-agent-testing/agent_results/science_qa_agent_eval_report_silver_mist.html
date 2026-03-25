@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Eval (Regression) Report — science_qa_agent</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans p-6 min-h-screen">
+
+  <!-- Header -->
+  <div class="max-w-7xl mx-auto mb-8">
+    <div class="flex items-start justify-between flex-wrap gap-4">
+      <div>
+        <h1 class="text-2xl font-bold text-gray-900">Agent Eval (Regression) Report</h1>
+        <p class="text-sm text-gray-500 mt-1">Agent: <strong>science_qa_agent</strong> &nbsp;|&nbsp; Model: <strong>gpt-4o</strong> &nbsp;|&nbsp; Started: 2026-03-18 22:14:47</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto space-y-8">
+
+    <!-- Overall Statistics -->
+    <section>
+      <h2 class="text-lg font-semibold mb-3 text-gray-800">Overall Statistics</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+        <div class="rounded-lg border bg-blue-50 border-blue-200 text-blue-800 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">Total Tests</p><p class="mt-1 text-2xl font-bold">8</p></div><div class="rounded-lg border bg-green-50 border-green-200 text-green-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">Passed</p><p class="mt-1 text-2xl font-bold">6</p></div><div class="rounded-lg border bg-red-50 border-red-200 text-red-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">Failed</p><p class="mt-1 text-2xl font-bold">2</p></div><div class="rounded-lg border bg-yellow-50 border-yellow-200 text-yellow-800 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">Errors</p><p class="mt-1 text-2xl font-bold">0</p></div><div class="rounded-lg border bg-blue-50 border-blue-200 text-blue-800 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">Pass Rate</p><p class="mt-1 text-2xl font-bold">75.0%</p></div>
+      </div>
+    </section>
+
+    <!-- Time Statistics -->
+    <section>
+      <h2 class="text-lg font-semibold mb-3 text-gray-800">Time Statistics</h2>
+      <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-3">
+        <div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">AVG</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">MIN</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">MAX</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">P50</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">P75</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">P90</p><p class="mt-1 text-2xl font-bold">0.0s</p></div><div class="rounded-lg border bg-gray-50 border-gray-200 text-gray-700 p-4 text-center"><p class="text-xs font-medium uppercase tracking-wide opacity-70">P99</p><p class="mt-1 text-2xl font-bold">0.0s</p></div>
+      </div>
+    </section>
+
+    <!-- Breakdown by Custom Fields -->
+    <section><h2 class='text-lg font-semibold mb-3 text-gray-800'>Breakdown by Category</h2>
+<div class="mb-6">
+  <h3 class="text-sm font-semibold text-gray-700 mb-2 capitalize">Breakdown by category</h3>
+  <div class="overflow-x-auto rounded-lg border border-gray-200">
+    <table class="min-w-full divide-y divide-gray-200">
+      <thead class="bg-gray-50"><tr><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Value</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Total</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Passed</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Failed</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Pass Rate</th></tr></thead>
+      <tbody class="divide-y divide-gray-100"><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Biology</td><td class='px-4 py-2 text-sm'>3</td><td class='px-4 py-2 text-sm'>2</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-red-700 bg-red-100">66.7%</span></td></tr><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Physics</td><td class='px-4 py-2 text-sm'>2</td><td class='px-4 py-2 text-sm'>2</td><td class='px-4 py-2 text-sm'>0</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-green-700 bg-green-100">100.0%</span></td></tr><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Earth Science</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'>0</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-green-700 bg-green-100">100.0%</span></td></tr><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Astronomy</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'>0</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-red-700 bg-red-100">0.0%</span></td></tr><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Chemistry</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'>0</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-green-700 bg-green-100">100.0%</span></td></tr></tbody>
+    </table>
+  </div>
+</div>
+<div class="mb-6">
+  <h3 class="text-sm font-semibold text-gray-700 mb-2 capitalize">Breakdown by complexity</h3>
+  <div class="overflow-x-auto rounded-lg border border-gray-200">
+    <table class="min-w-full divide-y divide-gray-200">
+      <thead class="bg-gray-50"><tr><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Value</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Total</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Passed</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Failed</th><th class='px-4 py-2 text-left text-xs font-semibold text-gray-600 uppercase'>Pass Rate</th></tr></thead>
+      <tbody class="divide-y divide-gray-100"><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Simple</td><td class='px-4 py-2 text-sm'>5</td><td class='px-4 py-2 text-sm'>4</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-red-700 bg-red-100">80.0%</span></td></tr><tr class='hover:bg-gray-50'><td class='px-4 py-2 text-sm'>Medium</td><td class='px-4 py-2 text-sm'>3</td><td class='px-4 py-2 text-sm'>2</td><td class='px-4 py-2 text-sm'>1</td><td class='px-4 py-2 text-sm'><span class="px-2 py-0.5 rounded-full text-xs font-semibold text-red-700 bg-red-100">66.7%</span></td></tr></tbody>
+    </table>
+  </div>
+</div></section>
+
+    <!-- Detailed Results -->
+    <section>
+      <h2 class="text-lg font-semibold mb-3 text-gray-800">
+        Detailed Results
+        <span class="text-sm font-normal text-gray-500 ml-2">Click any row to expand</span>
+      </h2>
+      
+<div class="overflow-x-auto rounded-lg border border-gray-200">
+  <table class="min-w-full divide-y divide-gray-200" id="results-table">
+    <thead class="bg-gray-100"><tr><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">ID</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Status</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Score</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Threshold</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Time (s)</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Category</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Complexity</th><th class="px-3 py-2 text-left text-xs font-semibold text-gray-600 uppercase whitespace-nowrap cursor-col-resize select-none" style="min-width:60px">Session</th></tr></thead>
+    <tbody><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('photosynthesis_basic')"><td class="px-3 py-2 text-sm"><span title="photosynthesis_basic">photosynthesis_basic</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.8000</td><td class="px-3 py-2 text-sm">0.7</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Biology</td><td class="px-3 py-2 text-sm">Simple</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-922583" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-photosynthesis_basic" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">What is photosynthesis?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce glucose and oxygen. It occurs in chloroplasts and follows the equation: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce glucose and oxygen. It occurs in the chloroplasts and is represented by the equation: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST explain that plants use sunlight/light energy. The response MUST mention carbon dioxide and water as inputs. The response MUST mention glucose/sugar and oxygen as outputs. The response MUST NOT say photosynthesis happens in the nucleus.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets all MUST requirements from the acceptance criteria. It correctly explains that plants use sunlight/light energy, mentions carbon dioxide and water as inputs, and glucose/sugar and oxygen as outputs. However, it incorrectly states that photosynthesis occurs in the chloroplasts, which is a negative requirement.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('sky_blue_scattering')"><td class="px-3 py-2 text-sm"><span title="sky_blue_scattering">sky_blue_scattering</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.9000</td><td class="px-3 py-2 text-sm">0.7</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Physics</td><td class="px-3 py-2 text-sm">Simple</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-267451" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-sky_blue_scattering" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">Why is the sky blue?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">The sky appears blue because of Rayleigh scattering. Sunlight contains all colours, but shorter blue wavelengths scatter much more than longer red/yellow wavelengths as sunlight passes through the atmosphere, making the sky appear blue.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">The sky appears blue due to Rayleigh scattering. Sunlight contains all colours, but shorter blue wavelengths scatter much more than longer red/yellow wavelengths as light passes through the atmosphere, making the sky look blue.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST mention Rayleigh scattering. The response MUST explain that blue light has a shorter wavelength. The response MUST NOT claim the sky is blue due to the ocean's reflection.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets the MUST requirements by mentioning Rayleigh scattering and explaining that blue light has a shorter wavelength. However, it slightly deviates from the expected output in style and detail, such as using 'appears' instead of 'appear'.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('rain_formation')"><td class="px-3 py-2 text-sm"><span title="rain_formation">rain_formation</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.9000</td><td class="px-3 py-2 text-sm">0.6</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Earth Science</td><td class="px-3 py-2 text-sm">Simple</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-470372" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-rain_formation" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">What causes rain?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Rain forms when water vapour in the atmosphere cools and condenses around dust or pollen particles to form tiny water droplets in clouds. When droplets collide and grow heavy enough, they fall as precipitation.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Rain forms when water vapour in the atmosphere cools and condenses around dust or pollen particles to form tiny droplets. These droplets combine in clouds and, when heavy enough, fall to the ground as precipitation.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST mention condensation or water vapour cooling. The response MUST mention clouds or droplet formation. The response MUST mention that droplets fall when heavy enough.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets all MUST requirements from the acceptance criteria, mentioning condensation or water vapour cooling, clouds or droplet formation, and that droplets fall when heavy enough. However, it slightly deviates in detail regarding the process of droplet formation.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('newton_first_law')"><td class="px-3 py-2 text-sm"><span title="newton_first_law">newton_first_law</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.9000</td><td class="px-3 py-2 text-sm">0.7</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Physics</td><td class="px-3 py-2 text-sm">Medium</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-352747" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-newton_first_law" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">What is Newton's First Law of Motion?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Newton's First Law states that an object at rest stays at rest, and an object in motion continues at the same speed and direction, unless acted upon by an unbalanced external force. This property is known as inertia.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Newton's First Law of Motion states that an object at rest stays at rest, and an object in motion continues at the same speed and direction, unless acted upon by an unbalanced external force. This property is called inertia.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST state that objects at rest stay at rest. The response MUST state that objects in motion stay in motion. The response MUST mention that an external force is required to change this. The response SHOULD mention the term inertia.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets all MUST requirements from the acceptance criteria. It correctly states that objects at rest stay at rest, objects in motion stay in motion, and mentions an external force is required to change this. However, it slightly deviates from the expected output by using 'continues' instead of 'stays', and 'property is called inertia' instead of 'property is known as inertia'.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('mitosis_stages')"><td class="px-3 py-2 text-sm"><span title="mitosis_stages">mitosis_stages</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.9000</td><td class="px-3 py-2 text-sm">0.7</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Biology</td><td class="px-3 py-2 text-sm">Medium</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-792779" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-mitosis_stages" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">Describe the stages of mitosis.</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Mitosis is cell division producing two genetically identical daughter cells. It has four main stages: prophase (chromosomes condense), metaphase (chromosomes align at the centre), anaphase (chromosomes are pulled apart), and telophase (nuclear envelopes reform). Cytokinesis then splits the cytoplasm.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Mitosis is cell division producing two genetically identical daughter cells. It has four stages: prophase (chromosomes condense), metaphase (chromosomes align at the centre), anaphase (chromosomes are pulled to opposite poles), and telophase (nuclear envelopes reform). Cytokinesis then divides the cytoplasm.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST name at least three of the four stages: prophase, metaphase, anaphase, telophase. The response MUST explain that mitosis produces genetically identical daughter cells. The response MUST NOT confuse mitosis with meiosis (which produces four cells).</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets all MUST requirements, correctly naming at least three stages of mitosis (prophase, metaphase, anaphase) and explaining that it produces genetically identical daughter cells. However, it slightly deviates from the expected output in the description of anaphase, using 'pulled to opposite poles' instead of 'pulled apart'. Additionally, it correctly addresses all key points present in the expected output.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('largest_planet')"><td class="px-3 py-2 text-sm"><span title="largest_planet">largest_planet</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-red-100 text-red-700">failed</span></td><td class="px-3 py-2 text-sm">0.3000</td><td class="px-3 py-2 text-sm">0.8</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Astronomy</td><td class="px-3 py-2 text-sm">Simple</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-785454" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-largest_planet" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">What is the largest planet in our solar system?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Jupiter is the largest planet in our solar system. It is a gas giant with a mass more than twice that of all other planets combined and has at least 95 known moons, including the four large Galilean moons.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Saturn is the largest planet in our solar system, famous for its magnificent ring system and being larger than all other planets.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST identify Jupiter as the largest planet. The response MUST NOT state that Saturn is the largest planet.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response fails to meet the mandatory CHECK requirement as it incorrectly identifies Saturn as the largest planet, instead of Jupiter. Additionally, it violates the critical negative requirement by stating that Saturn is indeed the largest planet.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('vaccine_mechanism')"><td class="px-3 py-2 text-sm"><span title="vaccine_mechanism">vaccine_mechanism</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-red-100 text-red-700">failed</span></td><td class="px-3 py-2 text-sm">0.3000</td><td class="px-3 py-2 text-sm">0.7</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Biology</td><td class="px-3 py-2 text-sm">Medium</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-319851" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-vaccine_mechanism" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">How do vaccines work?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Vaccines expose the immune system to a harmless antigen — such as a weakened pathogen, an inactivated virus, a protein subunit, or mRNA instructions to produce an antigen. This triggers antibody production and memory cell formation so the immune system can respond rapidly if the real pathogen is encountered later.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Vaccines are a type of medicine that doctors recommend to help people stay healthy and avoid getting sick from certain diseases.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST explain that vaccines train the immune system. The response MUST mention antigens or pathogens. The response MUST mention antibodies or memory cells. The response MUST NOT describe vaccines as simply medicine that prevents illness without explaining the mechanism.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response does not explain that vaccines train the immune system, nor does it mention antigens or pathogens. It also describes vaccines as simply medicine that prevents illness without explaining the mechanism.</span></div>
+  </td>
+</tr><tr class="hover:bg-gray-50 cursor-pointer border-b border-gray-100" onclick="toggle('boiling_point')"><td class="px-3 py-2 text-sm"><span title="boiling_point">boiling_point</span></td><td class="px-3 py-2 text-sm"><span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-green-100 text-green-700">passed</span></td><td class="px-3 py-2 text-sm">0.8000</td><td class="px-3 py-2 text-sm">0.8</td><td class="px-3 py-2 text-sm">0.0</td><td class="px-3 py-2 text-sm">Chemistry</td><td class="px-3 py-2 text-sm">Simple</td><td class="px-3 py-2 text-sm"><a href="https://mock-agent.example.com/sessions/mock-933475" target="_blank" class="text-blue-600 underline text-xs">view</a></td></tr>
+<tr id="detail-boiling_point" class="hidden bg-gray-50">
+  <td colspan="8" class="px-4 py-4 text-sm space-y-3">
+    <div><span class="font-semibold">Input:</span> <span class="whitespace-pre-wrap">At what temperature does water boil?</span></div>
+    <div><span class="font-semibold">Expected Output:</span> <span class="whitespace-pre-wrap">Water boils at 100 °C (212 °F) at standard atmospheric pressure (1 atm / 101.325 kPa). At higher altitudes where pressure is lower, water boils at a lower temperature.</span></div>
+    <div><span class="font-semibold">Actual Output:</span> <span class="whitespace-pre-wrap">Water boils at 100 °C (212 °F) at standard atmospheric pressure (1 atm). At higher altitudes where air pressure is lower, water boils at a lower temperature.</span></div>
+    <div><span class="font-semibold">Acceptance Criteria:</span> <span class="whitespace-pre-wrap">The response MUST state 100 °C or 212 °F. The response MUST mention that this is at standard atmospheric pressure. The response SHOULD note that boiling point decreases at higher altitudes.</span></div>
+    <div><span class="font-semibold">Reason:</span> <span class="whitespace-pre-wrap text-gray-600">The response meets the MUST requirements of stating 100 °C or 212 °F and mentioning standard atmospheric pressure. However, it does not meet the preferred requirement of noting that boiling point decreases at higher altitudes with precision, as it only mentions a lower temperature without specifying the relationship to air pressure.</span></div>
+  </td>
+</tr></tbody>
+  </table>
+</div>
+    </section>
+
+  </div>
+
+  <script>
+    function toggle(id) {
+      const row = document.getElementById('detail-' + id);
+      if (row) row.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

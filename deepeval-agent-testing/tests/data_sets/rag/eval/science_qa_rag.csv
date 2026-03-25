@@ -1,0 +1,2 @@
+id,user_query,expected_output,acceptance_criteria,threshold,metrics,category,complexity
+photosynthesis_rag,"What is photosynthesis?","Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen, taking place in the chloroplasts.","The response MUST mention sunlight or light energy. The response MUST mention chloroplasts. The response MUST mention glucose and oxygen as outputs. The response MUST NOT say photosynthesis happens in the mitochondria.",0.7,"contextual_relevancy,geval",Biology,Simple
